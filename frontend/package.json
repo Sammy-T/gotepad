@@ -9,10 +9,10 @@
     "preview": "vite preview"
   },
   "devDependencies": {
-    "vite": "^8.3.5"
+    "vite": "^8.4.0"
   },
   "dependencies": {
     "@picocss/pico": "^2.0.6",
-    "monaco-editor": "^0.57.0"
+    "monaco-editor": "^0.58.0"
   }
 }
